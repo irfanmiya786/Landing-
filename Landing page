@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join Our Telegram | Official Channel</title>
+  <meta name="description" content="Daily free updates, tips & exclusive content. Join our official Telegram channel in one tap." />
+  <meta property="og:title" content="Join Our Telegram" />
+  <meta property="og:description" content="Daily free updates, tips & exclusive content. Join now!" />
+  <meta property="og:type" content="website" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root{
+      --bg: #0b0f1a;    /* deep navy */
+      --card: #121827;  /* card background */
+      --muted: #8fa3b6; /* secondary text */
+      --brand: #4f46e5; /* indigo */
+      --brand2:#22d3ee; /* cyan */
+      --ok: #10b981;    /* green */
+      --danger:#ef4444; /* red */
+      --ring: rgba(79,70,229,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:#e5ecf5;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.15), transparent 60%),
+                 radial-gradient(1200px 600px at 110% 10%, rgba(79,70,229,.18), transparent 60%),
+                 var(--bg);
+    }
+    a{color:inherit;text-decoration:none}.container{max-width:1000px;margin:0 auto;padding:24px}
+
+.hero{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;
+  padding:32px 0 10px;
+}
+@media (max-width: 880px){.hero{grid-template-columns:1fr}}
+
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid rgba(255,255,255,.1);border-radius:999px;color:var(--muted);background:rgba(255,255,255,.03)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:44px;height:44px;border-radius:12px;box-shadow:0 10px 30px rgba(34,211,238,.2)}
+
+h1{font-size: clamp(28px, 5vw, 44px);line-height:1.1;margin:12px 0 10px}
+.lead{font-size:clamp(15px, 2.6vw, 18px);color:#c7d2e1}
+
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:20px;padding:20px;backdrop-filter: blur(6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.cta-wrap{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.16);cursor:pointer}
+.btn-primary{background:linear-gradient(90deg, var(--brand), var(--brand2));color:white;box-shadow:0 10px 30px rgba(34,211,238,.25)}
+.btn-ghost{background:rgba(255,255,255,.04);color:#e5ecf5}
+.btn:focus{outline:2px solid var(--ring);outline-offset:2px}
+
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.kpi{padding:16px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+.kpi b{font-size:24px}
+.kpi span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+@media (max-width:720px){.kpis{grid-template-columns:1fr}}
+
+.section{margin:30px 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature{padding:18px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+.feature h3{margin:0 0 6px;font-size:18px}
+.feature p{margin:0;color:#c7d2e1;font-size:14px}
+@media (max-width:900px){.features{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.features{grid-template-columns:1fr}}
+
+.faq{display:grid;grid-template-columns:1fr;gap:10px}
+.faq details{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:#cbd5e1}
+
+.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);padding:20px 0 30px}
+
+.floating{
+  position:fixed;inset:auto 16px 16px 16px;display:flex;gap:10px;justify-content:center;z-index:50
+}
+@media (min-width:680px){.floating{inset:auto 24px 24px auto}}
+
+.pulse{position:absolute;inset: -2px; border-radius: 16px; filter: blur(16px); background: conic-gradient(from 0deg, rgba(34,211,238,.25), rgba(79,70,229,.25), transparent 60%); animation: spin 6s linear infinite; opacity:.7}
+@keyframes spin {to{transform:rotate(360deg)}}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <div class="badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12l6 6L21 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Official Invite Page
+        </div>
+        <div class="logo" style="margin-top:14px">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" />
+          <div>
+            <div style="font-weight:700">@YourChannelName</div>
+            <div style="color:var(--muted);font-size:14px">Daily tips • Updates • Exclusive drops</div>
+          </div>
+        </div>
+        <h1>Hamare <span style="background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent">Telegram Channel</span> join karo — har din useful updates pao.</h1>
+        <p class="lead">Free resources, earning tricks, aur members-only alerts seedha aapke phone par. Niche button dabao aur turant join ho jao.</p><div class="cta-wrap">
+      <a class="btn btn-primary" id="joinTop" href="https://t.me/YourChannelUsername" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Join Telegram Now
+      </a>
+      <a class="btn btn-ghost" href="#why">Why Join?</a>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><b>50k+</b><span>Community Members</span></div>
+      <div class="kpi"><b>100%</b><span>Free to Join</span></div>
+      <div class="kpi"><b>24×7</b><span>Active Updates</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="position:relative;overflow:hidden;border-radius:16px">
+      <div class="pulse" aria-hidden="true"></div>
+      <img src="https://images.unsplash.com/photo-1555972721-3db03e0b93fb?q=80&w=1200&auto=format&fit=crop" alt="Preview" style="width:100%;display:block;border-radius:16px;position:relative"/>
+    </div>
+    <ul style="margin:14px 0 0;padding:0 0 0 18px;color:#c7d2e1">
+      <li>Exclusive alerts pehle yahi milte hain</li>
+      <li>Spam-free, focused content</li>
+      <li>Direct community support</li>
+    </ul>
+  </div>
+</header>
+
+<section id="why" class="section">
+  <div class="features">
+    <div class="feature">
+      <h3>⚡ Fast Updates</h3>
+      <p>Jo cheez kaam ki hai, wahi share hoti hai — no time waste.</p>
+    </div>
+    <div class="feature">
+      <h3>🎁 Free Resources</h3>
+      <p>Guides, templates, aur helpful links bilkul free.</p>
+    </div>
+    <div class="feature">
+      <h3>🤝 Community Help</h3>
+      <p>Questions ka quick reply — community aur admins se.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section card" aria-labelledby="cta2">
+  <h2 id="cta2" style="margin:0 0 8px;font-size:24px">Ready ho? 10 sec me join ho jao.</h2>
+  <p class="lead" style="margin:0 0 14px">Below button tap karo. Telegram app khul jayegi aur aap directly channel me pohonchoge.</p>
+  <div class="cta-wrap">
+    <a class="btn btn-primary" id="joinMid" href="https://t.me/YourChannelUsername" target="_blank" rel="noopener noreferrer">Join Free on Telegram</a>
+    <a class="btn btn-ghost" href="#faq">FAQs</a>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <h2 style="margin:0 0 12px;font-size:24px">FAQs</h2>
+  <div class="faq">
+    <details>
+      <summary>Join karne ke liye payment lagega?</summary>
+      <p>Nahi, ye channel free hai. Agar kabhi premium content hoga toh clearly mention kiya jayega.</p>
+    </details>
+    <details>
+      <summary>Phone number sabko dikhega?</summary>
+      <p>Nahi. Telegram me aapka number hide rehta hai (unless aap khud share karein).</p>
+    </details>
+    <details>
+      <summary>Daily kitni posts hoti hain?</summary>
+      <p>Quality pe focus — average 2–6 important updates per day.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div>© <span id="y"></span> Your Brand • All rights reserved.</div>
+  <div>Not affiliated with Telegram. “Telegram” is a trademark of Telegram FZ-LLC.</div>
+</footer>
+
+  </div>  <!-- Floating CTA for mobile -->  <div class="floating">
+    <a class="btn btn-primary" id="joinFloat" href="https://t.me/YourChannelUsername" target="_blank" rel="noopener noreferrer">Join on Telegram</a>
+  </div>  <script>
+    // Replace these with your real details
+    const TELEGRAM_LINK = "https://t.me/YourChannelUsername";  // 👈 your t.me link
+    const CHANNEL_NAME = "@YourChannelName";                    // 👈 your channel @username
+
+    // Apply replacements
+    document.querySelectorAll('#joinTop,#joinMid,#joinFloat').forEach(a=>a.href = TELEGRAM_LINK);
+    document.querySelectorAll('.logo div div:first-child').forEach(el=>el.textContent = CHANNEL_NAME);
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Simple UTM tagging for Ads (optional)
+    const params = new URLSearchParams(window.location.search);
+    const utm = params.get('utm_source') || 'instagram_ad';
+    document.querySelectorAll('#joinTop,#joinMid,#joinFloat').forEach(a=>{
+      try{
+        const u = new URL(TELEGRAM_LINK);
+        if(utm && !u.searchParams.get('start')){
+          // Telegram supports deep-link start param for bots; for channels it's ignored — still fine to track basic source.
+          u.searchParams.set('start', utm);
+        }
+        a.href = u.toString();
+      }catch(e){/* ignore invalid URL */}
+    });
+  </script></body>
+</html>
